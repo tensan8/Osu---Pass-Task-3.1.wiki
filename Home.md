@@ -16,9 +16,8 @@
 
 ## Assets
 
--Audio
- -Background music
- -Sound effects
--Design
--Scripting
--
+- Audio
+ - Background music
+ - Sound effects
+- Design
+- Scripting
