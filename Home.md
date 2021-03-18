@@ -8,8 +8,8 @@ Team Members
 | ------------- |:-------------:|:-------------:| -----:|
 | Alesandro Micheal Ferdinand |         |101228984 | Team Leader |
 | Ibrahim Ahmed |           | 101232969 | Game Developer 1|
-| Maxine Yang |             | 101220281 | User Interface Designer |
-| Kim Hansol  |             | 100083483 | Game Developer 2 |
+| Maxine Yang |  [[/images/Maxine.jpeg | height = 100px]]           | 101220281 | User Interface Designer |
+| Kim Hansol  |   [[/images/hansol.jpeg | height = 150px]]          | 100083483 | Game Developer 2 |
 
 Title of game we have decided to develop
 **osu!!**
