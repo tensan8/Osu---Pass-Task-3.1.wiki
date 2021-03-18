@@ -43,7 +43,9 @@ Sliders are longer beatmaps which requires the player to slide a ball from one e
 Spinners are simple beatmaps that require the player to spin and of which each of them have a timer to indicate how much time is left to spin the beatmap.
 
 ### Audio Style
-As osu!! is a rhythm game, the most important feature of the gameplay is the music. Users can create their own custom hitsounds to the hitsound library by converting any `.mp3` files to `.wav` files. Once the hitsound file has been uploaded to osu! it will be converted into an `.osz` file. The `.osz` file contains zip-compressed data that is used to play music, display graphics, and show players where and when they should interact with the game. All OSZ files are stored in the osu! database and can be downloaded by other players for them to play on their own device.
+As osu!! is a rhythm game, the most important feature of the gameplay is the music. Users can create their own custom hitsounds to the hitsound library by converting any `.mp3` files to `.wav` files. Once the hitsound file has been uploaded to osu! it will be converted into an `.osz` file. The `.osz` file contains zip-compressed data that is used to play music, display graphics, and show players where and when they should interact with the game. All OSZ files are stored in the osu! database and can be downloaded by other players for them to play on their own device. All hitsounds downloaded from the osu! library are saved in the player's local beatmap folder on their device
+
+Hitsounds are sounds that osu! plays in response to user input when interacting with hit circles, sliders, and spinners. Hitsounds are typically used to provide auditory feedback to the player to allow them to gauge their accuracy in relation to the song.
 
 
 
