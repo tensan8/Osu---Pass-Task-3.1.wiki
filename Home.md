@@ -15,8 +15,13 @@ Title of game we have decided to develop
 **osu!!**
 
 # <Overview of the gameplay>
+__________________________________________________________________________________________________
+## Title of game: osu!
+### Short Description of Gameplay
+osu! is a rhythm game originally intended to be played on a Nintendo DS but has since been developed to accommodate gameplay on PCs. The gameplay consists of beatmaps (or circles), longer beatmaps which require the player to drag a ball along the beatmap and a rotating spinner in which more points can be gained the faster the player spins.
 
-
+### Target Platform
+The main platform that osu! is based on is the Nintendo DS and a Personal Computer or laptop.
 <Game screens and flow>
 
 
