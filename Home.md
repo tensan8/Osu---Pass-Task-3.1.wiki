@@ -21,7 +21,7 @@ ________________________________________________________________________________
 osu! is a rhythm game originally intended to be played on a Nintendo DS but has since been developed to accommodate gameplay on PCs. The gameplay consists of beatmaps (or circles), longer beatmaps which require the player to drag a ball along the beatmap and a rotating spinner in which more points can be gained the faster the player spins.
 
 ### Target Platform
-The main platform that osu! is based on is the Nintendo DS and a Personal Computer or laptop.
+The main platform that osu! is based on is the Nintendo DS and a Personal Computer, laptop, or tablet.
 
 ### Visual Style
 #### Hit Circles
@@ -43,7 +43,7 @@ Sliders are longer beatmaps which requires the player to slide a ball from one e
 Spinners are simple beatmaps that require the player to spin and of which each of them have a timer to indicate how much time is left to spin the beatmap.
 
 ### Audio Style
-
+As osu!! is a rhythm game, the most important feature of the gameplay is the music. Users can create their own custom hitsounds to the hitsound library by converting any `.mp3` files to `.wav` files. Once the hitsound file has been uploaded to osu! it will be converted into an `.osz` file. The `.osz` file contains zip-compressed data that is used to play music, display graphics, and show players where and when they should interact with the game. All OSZ files are stored in the osu! database and can be downloaded by other players for them to play on their own device.
 
 
 
