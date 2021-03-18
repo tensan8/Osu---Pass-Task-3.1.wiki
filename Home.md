@@ -1,3 +1,4 @@
+### OSU WIKI
 <Team and Title Details>
 
 
@@ -14,3 +15,10 @@
 
 
 ## Assets
+
+-Audio
+ -Background music
+ -Sound effects
+-Design
+-Scripting
+-
