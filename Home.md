@@ -7,7 +7,7 @@ Team Members
 | Name        | Image           | Student ID         | Role  |
 | ------------- |:-------------:|:-------------:| -----:|
 | Alesandro Micheal Ferdinand |  [[/images/alesandro.jpg ]]           |101228984 | Team Leader |
-| Ibrahim Ahmed |           | 101232969 | Game Developer 1|
+| Ibrahim Ahmed |  [[/images/ibrahim.jpeg ]]           | 101232969 | Game Developer 1|
 | Maxine Yang |  [[/images/Maxine.jpeg ]]           | 101220281 | User Interface Designer |
 | Kim Hansol  |   [[/images/hansol.jpeg ]]          | 100083483 | Game Developer 2 |
 
