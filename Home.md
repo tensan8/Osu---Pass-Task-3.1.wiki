@@ -54,6 +54,29 @@ Spinners are simple beatmaps that require the player to spin and of which each o
 
 
 ## Gameplay
+Osu! is basically a rhythm game where every rhythm game has the same goal of getting the higher score by doing the correct action at the correct timing. The actions that can be done are varied from moving the cursor to pressing certain keys on the keyboard. Osu! itself has some different types of players according to their play styles. Osu! can be played by using Mouse only, Dual mouse, mouse and keyboard, until drawing tablet.
+
+Osu! will test the reflex and the beat understanding of the players since it will be hard to score a very high score if the player is not good enough at hearing the beats. There will be music being played for us after we have chosen the song that we want to play with. We will need to do the correct action with the most proper timing in order to make our scores become higher. The timing itself will depend on the difficulty level and the mod that has been chosen by the players, where a 1-star game will give us a simple beat while the higher stars will give us more complex beats with more varied actions. There are actually 4 types of modes that can be chosen by the players, which are Osu!, Taiko, Catch the Beat, or Osu!Mania. The players can change the mods in order to get a higher score or if the player wants to play Osu! just to relax, they can also choose the mods that can make the game easier to be played.
+
+### Osu!
+[[/images/osu.jpg|width=500px]]
+
+Osu! is the most popular mode that has brought this whole game to its popularity. In this mode, we will see several circles with numbers on them. The circles will have the other circles in the form of ring getting closer and smaller to the edge of the circles that have numbers on them. When the ring intersects the circle right on the edge, we will need to do the correct action in order to increase our score and survive from the game. There will be a health bar in the top-left of the screen where we need to keep this bar to be always filled since we can lose the game if we do not manage to keep it being filled because we keep missing the beat and actions. By default, the player will try to use a keyboard with a mouse to play the game where the mouse will control the cursor and the Z or X key on the keyboard will be used to hit the object at the right timing. The player can also change the mouse into tablet or touchscreen too and they can also change the key that needs to be pressed in the setting. There will be several types of hit circles that can be seen in this game and each of them will have different ways to be played.
+
+#### Hit Circle
+[[/images/hit_circle.jpg]]
+
+The first one will be the normal hit circle. When we encounter this type of circle, we only need to make sure that press either Z or X when the ring intersects the circle right on the edge of the circle. We will increase our score according to our timing accuracy and then we can also get extra health being filled into the health bar if we manage to hit the beat.
+
+#### Sliders
+[[/images/sliders.jpg]]
+
+As its name, we will need to slide the ball that appears on this type of circle by clicking at the circle and then drag the ball to follow the orang ring that surrounding it. We should not release the Z or X key when we drag the ball and it can be only released when the ball has reached its destination. We need to be careful with this slider since it can move in different directions so we may need to slide it in 2 different directions. The path can also have a curve shape so we need to focus on this type of hit object.
+
+#### Spinners
+[[/images/spinners.jpg]]
+
+We can easily notice a spinner by its form. Spinner will appear in the form of a big circle with a number on top of it. We will need to hold either the Z or the X key while moving our cursor in a circular direction or we can say that we spin the cursor inside of the spinner. We should not release the Z or the X key while spinning inside of the spinner since it will make us lose the score. The number on top of the spinner identifies the number of spins that can possibly be done by our spinning per minute speed for now.
 
 
 ## Assets
