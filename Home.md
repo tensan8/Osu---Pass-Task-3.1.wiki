@@ -29,7 +29,16 @@ Title of game we have decided to develop
 ## Assets
 
 - Audio
+  - music
   - Background music
   - Sound effects
 - Design
+  - Objects
+  - thumbnails
+  - font
 - Scripting
+  - Networking
+  - Special effects  
+- GUI
+  - Icons
+  - backgrounds 
