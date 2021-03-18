@@ -1,5 +1,5 @@
 ### OSU WIKI
-# <Team and Title Details>
+## Team and Title Details
 __________________________________________________________________________________________________
 ## SWE20001 Development Project 1
 Lab 2 Group 5
@@ -14,7 +14,7 @@ Team Members
 Title of game we have decided to develop
 **osu!!**
 
-# <Overview of the gameplay>
+## Overview of the gameplay
 __________________________________________________________________________________________________
 ## Title of game: osu!
 ### Short Description of Gameplay
