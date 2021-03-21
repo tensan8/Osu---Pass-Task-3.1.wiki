@@ -107,9 +107,7 @@ The background transparent icon and the "Mode" box will change to depict what mo
 
 ### Results screen
 You can access your online results by scrolling down or pressing the obvious button.
-
 Note: The results screen may change depending on the used skin.
-
 
 
 _Interface Reference: https://osu.ppy.sh/wiki/ro/Interface_
