@@ -49,10 +49,10 @@ Hitsounds are sounds that osu! plays in response to user input when interacting 
 
 
 
-<Game screens and flow>
+##Game screens and flow
 
 
-<User Interface>
+##User Interface
 
 
 ## Gameplay
