@@ -50,7 +50,7 @@ Hitsounds are sounds that osu! plays in response to user input when interacting 
 
 
 ## Game screens and flow
-![](C:\Users\ibrah\Desktop\flowchart.png)
+![](images\flowchart.png)
 
 ## User Interface
 
