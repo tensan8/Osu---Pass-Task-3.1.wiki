@@ -53,6 +53,63 @@ Hitsounds are sounds that osu! plays in response to user input when interacting 
 [[/images/flowchart.png|width=500px]]
 
 ## User Interface
+### Main Menu
+The osu!cookie [1] pulses according to the BPM of any song currently playing on the main menu. In addition, bars will extend out of the osu!cookie in accordance to the song's volume. If no song is playing, it pulses at a slow 60 BPM. The elements of the main menu are as follows:
+
+[2] Click Play (P) or the logo to switch to the Solo mode song selection screen.
+[3] Click Edit (E) to open the Editor mode song selection screen.
+[4] Click Options (O) to go to the Options screen.
+[5] Click Exit (Esc) to exit osu!.
+[6] A random useful tip is displayed below the menu.
+[7] In the lower-left is a link to the osu! website, as well as copyright information.
+[8] Connection result to Bancho! In this picture it is not shown, but the connection result looks like a chain link.
+[9] In the bottom right are the chat controls for the extended chat window (called "Player List" here) and the regular chat window (F9 & F8, respectively).
+[10] In the upper right is the osu! jukebox which plays the songs in random order. The top shows the song currently playing. The buttons, from left to right, do as follows:
+Previous Track
+Play
+Pause
+Stop (the difference between Play and Stop is that Stop will reset the song to the beginning, while Pause simply pauses it)
+Next Track
+View Song Info. This toggles the top bar showing the song info between being permanent and temporary. When permanent, the info bar will stay visible until it fades out with the rest of the UI. When temporary, it will disappear a little while after a song has been chosen. It will stay hidden until it is toggled again, or another song plays.
+[11] The number of beatmaps you have available, how long your osu!client has been running, and your system clock.
+[12] Your profile, click on it to display the User Options (see below).
+
+### User Options
+Access this screen by clicking your profile at the top left of the main menu. You cannot access the Chat Consoles while viewing the user option screen. You can select any item by pressing the corresponding number on the option:
+
+1. View Profile: Opens up your profile page in your default web browser.
+2. Sign Out: Sign out of your account (after signing out, the Options sidebar will prompt you to sign in).
+3. Change Avatar: Open up the edit avatar page in your default web browser.
+4. Close: Close this dialog
+
+### Play Menu
+* Click Solo (P) to play alone.
+* Click Multi (M) to play with other people. You will be directed to the Multi Lobby (see below).
+* Click Back to return to the main menu.
+
+### Song Selection Screen
+You can identify the current mode selected by either looking at the icon in the bottom left, above Mode, or by looking at the transparent icon in the center of the screen. These are the four you will see:
+
+*  is osu!
+*  is osu!taiko
+*  is osu!catch
+*  is osu!mania
+Before continuing on, this screen has too many elements to note with easily, noticeable numbers. The subsections below will focus on one part of the screen at a time, starting from the top down and left to right.
+
+### Gameplay toolbox
+This section can be called the gameplay toolbox. We will cover each button's use from left to right.
+
+Press Esc or click the Back button to return to main menu.
+
+Click on the Mode button to open up a list of gameplay modes available on osu!. Click on your desired gameplay mode and osu! will switch to that gameplay mode style - the scoreboard will change accordingly. Alternatively, you can press Ctrl and 1 (osu!), 2 (osu!taiko), 3 (osu!catch), or 4 (osu!mania) to change the gamemode.
+
+The background transparent icon and the "Mode" box will change to depict what mode is currently selected.
+
+### Results screen
+You can access your online results by scrolling down or pressing the obvious button.
+
+Note: The results screen may change depending on the used skin.
+
 
 
 ## Gameplay
