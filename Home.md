@@ -110,7 +110,7 @@ You can access your online results by scrolling down or pressing the obvious but
 
 Note: The results screen may change depending on the used skin.
 
-
+Interface Reference: https://osu.ppy.sh/wiki/ro/Interface
 
 ## Gameplay
 Osu! is basically a rhythm game where every rhythm game has the same goal of getting the higher score by doing the correct action at the correct timing. The actions that can be done are varied from moving the cursor to pressing certain keys on the keyboard. Osu! itself has some different types of players according to their play styles. Osu! can be played by using Mouse only, Dual mouse, mouse and keyboard, until drawing tablet.
