@@ -72,7 +72,7 @@ Stop (the difference between Play and Stop is that Stop will reset the song to t
 Next Track
 View Song Info. This toggles the top bar showing the song info between being permanent and temporary. When permanent, the info bar will stay visible until it fades out with the rest of the UI. When temporary, it will disappear a little while after a song has been chosen. It will stay hidden until it is toggled again, or another song plays.
 [11] The number of beatmaps you have available, how long your osu!client has been running, and your system clock.
-[12] Your profile, click on it to display the User Options (see below).
+[12] Your profile, click on it to display the User Options.
 
 ### User Options
 Access this screen by clicking your profile at the top left of the main menu. You cannot access the Chat Consoles while viewing the user option screen. You can select any item by pressing the corresponding number on the option:
@@ -84,7 +84,7 @@ Access this screen by clicking your profile at the top left of the main menu. Yo
 
 ### Play Menu
 * Click Solo (P) to play alone.
-* Click Multi (M) to play with other people. You will be directed to the Multi Lobby (see below).
+* Click Multi (M) to play with other people. You will be directed to the Multi Lobby.
 * Click Back to return to the main menu.
 
 ### Song Selection Screen
