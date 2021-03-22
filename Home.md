@@ -56,23 +56,23 @@ Hitsounds are sounds that osu! plays in response to user input when interacting 
 ### Main Menu
 The osu!cookie [1] pulses according to the BPM of any song currently playing on the main menu. In addition, bars will extend out of the osu!cookie in accordance to the song's volume. If no song is playing, it pulses at a slow 60 BPM. The elements of the main menu are as follows:
 
-[2] Click Play (P) or the logo to switch to the Solo mode song selection screen.
-[3] Click Edit (E) to open the Editor mode song selection screen.
-[4] Click Options (O) to go to the Options screen.
-[5] Click Exit (Esc) to exit osu!.
-[6] A random useful tip is displayed below the menu.
-[7] In the lower-left is a link to the osu! website, as well as copyright information.
-[8] Connection result to Bancho! In this picture it is not shown, but the connection result looks like a chain link.
-[9] In the bottom right are the chat controls for the extended chat window (called "Player List" here) and the regular chat window (F9 & F8, respectively).
-[10] In the upper right is the osu! jukebox which plays the songs in random order. The top shows the song currently playing. The buttons, from left to right, do as follows:
+2. Click Play (P) or the logo to switch to the Solo mode song selection screen.
+3. Click Edit (E) to open the Editor mode song selection screen.
+4. Click Options (O) to go to the Options screen.
+5. Click Exit (Esc) to exit osu!.
+6. A random useful tip is displayed below the menu.
+7. In the lower-left is a link to the osu! website, as well as copyright information.
+8. Connection result to Bancho! In this picture it is not shown, but the connection result looks like a chain link.
+9. In the bottom right are the chat controls for the extended chat window (called "Player List" here) and the regular chat window (F9 & F8, respectively).
+10. In the upper right is the osu! jukebox which plays the songs in random order. The top shows the song currently playing. The buttons, from left to right, do as follows:
 Previous Track
 Play
 Pause
 Stop (the difference between Play and Stop is that Stop will reset the song to the beginning, while Pause simply pauses it)
 Next Track
 View Song Info. This toggles the top bar showing the song info between being permanent and temporary. When permanent, the info bar will stay visible until it fades out with the rest of the UI. When temporary, it will disappear a little while after a song has been chosen. It will stay hidden until it is toggled again, or another song plays.
-[11] The number of beatmaps you have available, how long your osu!client has been running, and your system clock.
-[12] Your profile, click on it to display the User Options.
+11. The number of beatmaps you have available, how long your osu!client has been running, and your system clock.
+12. Your profile, click on it to display the User Options.
 
 ### User Options
 Access this screen by clicking your profile at the top left of the main menu. You cannot access the Chat Consoles while viewing the user option screen. You can select any item by pressing the corresponding number on the option:
